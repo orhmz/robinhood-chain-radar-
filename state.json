@@ -1,6 +1,6 @@
 {
-  "last_observed_head": 137911948,
-  "observed_at_utc": "2026-12-14T14:16:53.791875+00:00",
-  "head_timestamp_utc": "2026-12-14T14:16:49+00:00",
+  "last_observed_head": 138722438,
+  "observed_at_utc": "2026-12-15T14:00:12.717050+00:00",
+  "head_timestamp_utc": "2026-12-15T14:00:08+00:00",
   "last_fully_scanned_contract_block": null
 }
