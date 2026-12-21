@@ -1,8 +1,8 @@
 {
   "chain_id": 4663,
-  "last_scanned_block": 111010063,
-  "last_scanned_block_hash": "0x37debc986fd867d402b816ec01f75d0b762b51abfa01cfe4d2f051f7a32f5cb5",
-  "updated_at_utc": "2026-12-21T05:46:22.472494+00:00",
+  "last_scanned_block": 111010075,
+  "last_scanned_block_hash": "0xe59d28d0d1dfb46f71b802d4967e84751e84c9af575800fae042336977d99d52",
+  "updated_at_utc": "2026-12-21T15:31:56.193597+00:00",
   "historical_gap_before_bootstrap": true,
   "coverage_type": "top_level_contract_creation_only"
 }
